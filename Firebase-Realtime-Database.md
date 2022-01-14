@@ -1,4 +1,4 @@
 # Firebase Realtime Database
 * Basiert auf NOSQL
 
-![user_object](https://user-images.githubusercontent.com/74180300/149506723-281b2fc7-dc4d-4e1b-bf33-7be5c7885fa1.png)
+![user_object](https://user-images.githubusercontent.com/74180300/149506915-312c22e1-d72a-4c59-bb5f-de8716d44c11.png)
